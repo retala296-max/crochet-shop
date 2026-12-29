@@ -1,0 +1,25 @@
+# 1. Secrets & environment variables (NEVER push these to GitHub!)
+.env
+.env.local
+.env.*
+!.env.example
+
+# 2. Installed packages (can be huge, recreated via npm install)
+node_modules/
+
+# 3. Build outputs & caches
+dist/
+build/
+.next/
+.vercel/
+.cache/
+
+# 4. Logs & temporary test files
+*.log
+npm-debug.log*
+coverage/
+
+# 5. Operating System / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
