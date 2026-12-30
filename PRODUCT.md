@@ -1,4 +1,4 @@
-A website online shop owned by a local crochet buyer to buy handmade crochet dolls and items.
+A website online shop owned by a local crochet seller to buy handmade crochet dolls and items.
 
 One sentence: For customers , the online shop helps view items online. it should have all basic online shop feature.
 
