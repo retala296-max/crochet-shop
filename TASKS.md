@@ -5,21 +5,21 @@ Work through one small checkbox task at a time. Run `npm test` and `npm run lint
 ---
 
 ## Slice 0: Setup & 1 Passing Test
-- [ ] Check Next.js 16 basics in `node_modules/next/dist/docs/` and create minimal `app/layout.tsx`, `app/globals.css`, and `app/page.tsx` so `npm run dev` renders a welcome page.
-- [ ] Ask the user before installing `vitest`, then install it as a devDependency.
-- [ ] Add `"test": "vitest run"` to `package.json` scripts and configure Vitest with the `@/` path alias (`vitest.config.ts`).
-- [ ] Create `lib/core/pricing.ts` with `calculateUnitPriceCents` and `formatPrice`.
-- [ ] Create `lib/core/pricing.test.ts` with at least 1 passing unit test.
-- [ ] Run `npm test`, `npm run lint`, and `npm run dev` and confirm everything passes.
+- [x] Check Next.js 16 basics in `node_modules/next/dist/docs/` and create minimal `app/layout.tsx`, `app/globals.css`, and `app/page.tsx` so `npm run dev` renders a welcome page.
+- [x] Ask the user before installing `vitest`, then install it as a devDependency.
+- [x] Add `"test": "vitest run"` to `package.json` scripts and configure Vitest with the `@/` path alias (`vitest.config.ts`).
+- [x] Create `lib/core/pricing.ts` with `calculateUnitPriceCents` and `formatPrice`.
+- [x] Create `lib/core/pricing.test.ts` with at least 1 passing unit test.
+- [x] Run `npm test`, `npm run lint`, and `npm run dev` and confirm everything passes.
 
 ## Slice 1: Save & List My Main Item in Supabase
 - [ ] Create a Supabase project and save `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env.local` (verify `.env.local` is git-ignored).
-- [ ] Ask the user before installing `@supabase/supabase-js` and `@supabase/ssr`, then install them.
+- [x] Ask the user before installing `@supabase/supabase-js` and `@supabase/ssr`, then install them.
 - [ ] Create the `items` table in Supabase and save the SQL in `supabase/schema.sql`.
-- [ ] Add `lib/db/client.ts` (browser client) and `lib/db/server.ts` (server client).
-- [ ] Add `Item` types in `lib/core/types.ts` and `validateItemInput` + tests in `lib/core/validation.ts` / `lib/core/validation.test.ts`.
-- [ ] Add `listItems()` and `createItem()` in `lib/db/items.ts`.
-- [ ] Add a simple form + list (temporary on `/` until Slice 2 moves the form to `/admin`) to save a crochet item and display saved items.
+- [x] Add `lib/db/client.ts` (browser client) and `lib/db/server.ts` (server client).
+- [x] Add `Item` types in `lib/core/types.ts` and `validateItemInput` + tests in `lib/core/validation.ts` / `lib/core/validation.test.ts`.
+- [x] Add `listItems()` and `createItem()` in `lib/db/items.ts`.
+- [x] Add a simple form + list (temporary on `/` until Slice 2 moves the form to `/admin`) to save a crochet item and display saved items.
 - [ ] Confirm a newly added item is saved in Supabase and still appears after refreshing the page.
 
 ## Slice 2: Owner Login & Protected Item Management
